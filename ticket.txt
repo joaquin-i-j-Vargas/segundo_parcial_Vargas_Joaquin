@@ -1,0 +1,5 @@
+Nombre producto	Cantidad	Subtotal
+--------------------------------------------------
+Auriculares Sony	1		$35000.3
+
+TOTAL A PAGAR: $35000.3
